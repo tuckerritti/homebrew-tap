@@ -1,6 +1,6 @@
 cask "ai-usage" do
-  version "1.0.5,9"
-  sha256 "0e0edf343cea88ca2dfc8fae61a0cbe9ff774a21121f1012ac76e292525a5a0d"
+  version "1.0.6,10"
+  sha256 "4f2202d2e2c1b0d8e7e4bab4828b1ec9c8bc571b375d1785e5e69eb871e63f6b"
 
   url "https://github.com/tuckerritti/ai-usage-menu-bar/releases/download/v#{version.csv.first}/AI-Usage-#{version.csv.first}-#{version.csv.second}.dmg"
   name "AI Usage"
